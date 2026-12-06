@@ -3,7 +3,7 @@ name: Build camera.fs APK
 on:
   workflow_dispatch:
   push:
-    branches: [ utama ]
+    branches: [ main ]
 
 permissions:
   contents: read
